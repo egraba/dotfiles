@@ -1,25 +1,3 @@
-#
-# OMZ settings
-#
-# List of complete settings: https://github.com/ohmyzsh/ohmyzsh/wiki/Settings#zsh
-#
-
-# Main settings
-export ZSH="$HOME/.oh-my-zsh"
-ZSH_THEME=agnoster
-plugins=(git colored-man-pages colorize python brew macos)
-
-# Completion settings
-COMPLETION_WAITING_DOTS=true
-
-# Library settings
-ENABLE_CORRECTION=true
-
-#
-# End of OMZ settings
-#
-source $ZSH/oh-my-zsh.sh
-
 # Enables extended globbing patterns
 setopt extended_glob
 
@@ -36,3 +14,6 @@ export NVM_DIR="$HOME/.nvm"
 
 # Machine-specific config and secrets (untracked)
 [ -f "$HOME/.zshrc.local" ] && source "$HOME/.zshrc.local"
+
+# Starship
+eval "$(starship init zsh)"

@@ -1,6 +1,6 @@
 STOW_DIR := $(shell pwd)
 TARGET := $(HOME)
-PACKAGES := git zsh nvim
+PACKAGES := git zsh nvim starship
 
 .PHONY: install uninstall $(addprefix stow-,$(PACKAGES)) $(addprefix unstow-,$(PACKAGES))
 
