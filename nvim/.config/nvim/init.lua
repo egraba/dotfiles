@@ -4,7 +4,7 @@
 local opt = vim.opt
 
 -- Theme -----------------------------------------------------------------
-opt.background = "dark"
+--opt.background = "dark"
 vim.cmd.colorscheme("sorbet")
 
 -- Display ---------------------------------------------------------------
